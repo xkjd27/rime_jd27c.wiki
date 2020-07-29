@@ -14,6 +14,6 @@
 
 ## 安装
 1. 安装Rime
-2. [下载](https://github.com/TsFreddie/jdc_lambda/archive/master.zip)本项目
+2. [下载](https://github.com/TsFreddie/rime_jd27c/archive/master.zip)本项目
 3. 将rime_jd27c-master/rime中的配置文件复制到您的Rime用户文件夹中
 4. 通过Rime进行部署
